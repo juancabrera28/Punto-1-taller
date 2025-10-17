@@ -11,20 +11,16 @@ package Modelo;
 import java.util.ArrayList;
 
 public class controladorCompetidor {
-    // Lista privada con los competidores registrados
     private ArrayList<Competidor> lista = new ArrayList<>();
 
-    // Agregar competidor a la lista
     public void agregarCompetidor(Competidor c) {
         lista.add(c);
     }
 
-    // Retornar la lista (solo lectura)
     public ArrayList<Competidor> getLista() {
         return lista;
     }
 
-    // Mostrar todos los competidores en texto
     public String mostrarCompetidores() {
         if (lista.isEmpty()) {
             return "No hay competidores registrados.";
