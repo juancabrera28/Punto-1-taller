@@ -11,9 +11,9 @@ package Modelo;
 public class ciclistaResistencia extends Competidor {
     private double kilometrosRecorridos;
 
-    public ciclistaResistencia(String nombre, int edad, String pais, int ranking, double estatura, double peso, double km) {
+    public ciclistaResistencia(String nombre, int edad, String pais, int ranking, double estatura, double peso, double kilometrosRecorridos) {
         super(nombre, edad, pais, ranking, estatura, peso);
-        this.kilometrosRecorridos = km;
+        this.kilometrosRecorridos = kilometrosRecorridos;
     }
 
     @Override
