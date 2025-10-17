@@ -34,6 +34,7 @@ public class Competidor {
 
     public void setRanking(int ranking) { this.ranking = ranking; }
 
+    // Métodos sobrecargados
     public void actualizarRanking(int puntos) {
         ranking -= puntos / 10; 
     }
@@ -42,8 +43,9 @@ public class Competidor {
         ranking -= bonificacion ? puntos / 8 : puntos / 10;
     }
 
+    // Sobreescritura
     @Override
     public String toString() {
-        return "Nombre: " + nombre + ", País: " + pais + ", Ranking actual: " + ranking;
+        return "Nombre: " + nombre + ", País: " + pais + ", Edad: " + edad + ", Ranking: " + ranking + ", Estatura: " + estatura + "m, Peso: " + peso + "kg";
     }
 }
