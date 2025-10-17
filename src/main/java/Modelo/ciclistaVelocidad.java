@@ -18,6 +18,6 @@ public class ciclistaVelocidad extends Competidor {
 
     @Override
     public String toString() {
-        return super.toString() + " | Tipo: Velocidad | Tiempo promedio: " + tiempoPromedio;
+        return super.toString() + " | Tipo: Velocidad | Tiempo promedio: " + tiempoPromedio + " s";
     }
 }
