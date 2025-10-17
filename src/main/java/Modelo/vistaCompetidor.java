@@ -11,6 +11,11 @@ package Modelo;
 import javax.swing.JOptionPane;
 
 public class vistaCompetidor {
+    
+    public String pedirDato(String mensaje) {
+        return JOptionPane.showInputDialog(mensaje);
+    }
+    
     public void mostrarMensaje(String mensaje) {
         JOptionPane.showMessageDialog(null, mensaje);
     }
